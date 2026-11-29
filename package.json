@@ -1,0 +1,76 @@
+{
+  "name": "bis-exchange-rate",
+  "version": "1.3.32",
+  "description": "Official Bank for International Settlements (BIS) weekly exchange rates — 128 currencies vs USD, history since 2000. Free on every plan, history included. Zero-dependency Node.js/TypeScript client.",
+  "keywords": [
+    "bis",
+    "bank-for-international-settlements",
+    "bank",
+    "for",
+    "international",
+    "settlements",
+    "exchange-rate",
+    "exchange-rates",
+    "exchange-rate-api",
+    "exchangerate",
+    "exchange rate",
+    "exchange rates",
+    "usd-exchange-rate",
+    "currency",
+    "forex",
+    "fx",
+    "usd",
+    "currency-api",
+    "currency-exchange-rates",
+    "forex-api",
+    "currency-conversion",
+    "currency-exchange",
+    "currency-rates",
+    "central-bank",
+    "official-rates",
+    "api",
+    "typescript",
+    "money",
+    "convert",
+    "conversion",
+    "exchange",
+    "rate",
+    "accounting",
+    "utilities",
+    "number",
+    "cart",
+    "ecommerce"
+  ],
+  "homepage": "https://allratestoday.com/central-bank-rates-api/bis/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AllRates-Today/bis-exchange-rate.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AllRates-Today/bis-exchange-rate/issues"
+  },
+  "license": "MIT",
+  "author": "AllRatesToday <hello@allratestoday.com> (https://allratestoday.com)",
+  "type": "module",
+  "main": "./index.cjs",
+  "module": "./index.mjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs",
+      "require": "./index.cjs"
+    }
+  },
+  "files": [
+    "index.mjs",
+    "index.cjs",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "sideEffects": false
+}
