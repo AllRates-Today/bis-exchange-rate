@@ -1,7 +1,7 @@
 {
   "name": "bis-exchange-rate",
   "version": "1.3.32",
-  "description": "Official Bank for International Settlements (BIS) weekly exchange rates — 128 currencies vs USD, history since 2000. Free on every plan, history included. Zero-dependency Node.js/TypeScript client.",
+  "description": "Official Bank for International Settlements (BIS) weekly exchange rates — 128 currencies vs USD, history since 2000. Zero-dependency Node.js/TypeScript client.",
   "keywords": [
     "bis",
     "bank-for-international-settlements",

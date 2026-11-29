@@ -13,7 +13,6 @@
 
 - 🏛️ **Official rates** — Bank for International Settlements's own table, with the publisher's own `rate_date` on every response
 - 📅 **History back to 2000** — point-in-time tables and daily series for any past date
-- 🆓 **Free on every plan, history included** — no paid plan and no quota cost, as the BIS terms of use require; the BIS is cited as the source
 - 🔀 **Official vs derived, always flagged** — computed inverse/cross pairs carry `derived: true`, never mixed with official prints
 - ⚡ **Zero dependencies** — pure ESM + CJS over global `fetch`; Node 18+, Bun, Deno, and edge runtimes
 - 🔷 **Type-safe** — full TypeScript definitions shipped with the package
@@ -23,7 +22,7 @@
 
 ## 🔑 Get your API key
 
-Get a free API key at [allratestoday.com/register](https://allratestoday.com/register) — no credit card required. Every method is on every plan, free included, history and dated tables too, and BIS calls cost no quota: the BIS terms of use do not allow a charge for its data. A (free) key is still required.
+Get a free API key at [allratestoday.com/register](https://allratestoday.com/register) — no credit card required. Latest rates are on every plan, including free.
 
 ## 📈 Latest official table
 
@@ -32,75 +31,7 @@ Get a free API key at [allratestoday.com/register](https://allratestoday.com/reg
 The image is rendered live from the keyless endpoint, so it follows the international organisation's publications on npm and on GitHub alike without a new release. The same table as text is folded below for search and copy-paste: on GitHub [a daily Action](.github/workflows/daily-table.yml) refreshes it whenever the international organisation publishes a new table; on npm it is as of the package's publish date.
 
 <!-- daily-table:start -->
-<details>
-<summary>Table as text: published 2026-11-24 by Bank for International Settlements — 123 rates, first 60 shown. Updated 2026-11-29.</summary>
-
-| Base | Quote | Type | Rate |
-| --- | --- | --- | ---: |
-| USD | AED | reference | 3.6725 |
-| USD | ALL | reference | 81.89 |
-| USD | AMD | monthly_average | 363.594762 |
-| USD | ANG | monthly_average | 1.79 |
-| USD | AOA | monthly_average | 912.9234 |
-| USD | ARS | monthly_average | 1525.0191 |
-| USD | ARS | reference | 1545.3974 |
-| USD | AUD | reference | 1.505701 |
-| USD | AWG | monthly_average | 1.79 |
-| USD | AZN | monthly_average | 1.7 |
-| USD | BAM | monthly_average | 1.744576 |
-| USD | BAM | reference | 1.750653 |
-| USD | BBD | monthly_average | 2 |
-| USD | BDT | monthly_average | 122.950577 |
-| USD | BHD | monthly_average | 0.376 |
-| USD | BIF | monthly_average | 2997.98 |
-| USD | BND | reference | 1.2911 |
-| USD | BRL | reference | 5.8696525 |
-| USD | BSD | monthly_average | 1 |
-| USD | BTN | monthly_average | 95.464124 |
-| USD | BWP | monthly_average | 17.6901 |
-| USD | BYN | monthly_average | 2.9462 |
-| USD | BZD | monthly_average | 2 |
-| USD | CAD | reference | 1.432728 |
-| USD | CHF | reference | 0.837636 |
-| USD | CLP | reference | 1017.66 |
-| USD | CNY | reference | 6.664508 |
-| USD | COP | reference | 3415.1 |
-| USD | CRC | monthly_average | 449.528 |
-| USD | CVE | monthly_average | 95.158714 |
-| USD | CZK | reference | 22.282222 |
-| USD | DJF | monthly_average | 177.721 |
-| USD | DKK | reference | 6.817842 |
-| USD | DOP | monthly_average | 58.8755 |
-| USD | DZD | monthly_average | 134.503655 |
-| USD | DZD | reference | 135.9107 |
-| USD | EGP | monthly_average | 50.3017 |
-| USD | ERN | monthly_average | 15.075 |
-| USD | EUR | reference | 0.912159 |
-| USD | FJD | monthly_average | 2.232291 |
-| USD | GBP | reference | 0.763477 |
-| USD | GEL | monthly_average | 2.6114 |
-| USD | GMD | monthly_average | 72.354398 |
-| USD | GTQ | monthly_average | 7.63186 |
-| USD | HKD | reference | 7.841832 |
-| USD | HNL | monthly_average | 26.880329 |
-| USD | HTG | monthly_average | 130.5176 |
-| USD | HUF | reference | 337.225212 |
-| USD | IDR | reference | 18228.203959 |
-| USD | ILS | reference | 3.340144 |
-| USD | INR | reference | 92.918909 |
-| USD | ISK | reference | 125.15 |
-| USD | JMD | monthly_average | 158.050875 |
-| USD | JOD | monthly_average | 0.71 |
-| USD | JPY | reference | 159.071422 |
-| USD | KES | monthly_average | 129.54 |
-| USD | KGS | monthly_average | 87.44959 |
-| USD | KHR | monthly_average | 4049.725806 |
-| USD | KMF | monthly_average | 424.362726 |
-| USD | KRW | reference | 1344.513363 |
-
-</details>
-
-[Full table on the Bank for International Settlements rates page](https://allratestoday.com/central-bank-rates-api/bis/) · Source: [Bank for International Settlements (BIS), bilateral exchange rates (WS_XRU), https://data.bis.org/topics/XRU. Served free of charge under the BIS terms of use; not an official BIS product.](https://allratestoday.com/central-bank-rates-api/bis/). Rates are as printed by the international organisation; AllRatesToday is not affiliated with it.
+_The table is filled in by the daily workflow._
 <!-- daily-table:end -->
 
 ## 📦 Installation
@@ -190,7 +121,7 @@ console.log(table.rate_date, table.rates.length);
 
 ### Table for a date
 
-Every plan, free included, at no quota cost. The official table for any date since 2000 — weekends and holidays return the most recent published date, flagged via `published_on_requested_date`, which is exactly the in-force rate a filing needs.
+Paid plans. The official table for any date since 2000 — weekends and holidays return the most recent published date, flagged via `published_on_requested_date`, which is exactly the in-force rate a filing needs.
 
 ```js
 import { getRatesForDate } from 'bis-exchange-rate';
@@ -215,7 +146,7 @@ const one = await getRatesForDate('2026-06-30', { apiKey: 'art_live_...', source
 
 ### Daily time series
 
-Every plan, free included, at no quota cost. One resolved rate per publication date — ready for charting, revaluation runs, or audit workpapers.
+Paid plans. One resolved rate per publication date — ready for charting, revaluation runs, or audit workpapers.
 
 ```js
 import { getHistory } from 'bis-exchange-rate';
@@ -257,7 +188,7 @@ Bank for International Settlements currently publishes rates covering **128 curr
 
 ## 🏛️ Source
 
-The Bank for International Settlements in Basel, owned by about 60 central banks, compiles the exchange rates its members report into one dataset: daily rates against the U.S. dollar for about 70 currencies and monthly averages for about 180, many with history going back decades. It updates the daily series about once a week, a few days behind the central banks themselves. The API serves the daily rates under base USD and, for currencies with no daily series, the newest monthly average, dated the month's last day. BIS data is free on every AllRatesToday plan, with no quota cost, as the BIS terms of use require; the BIS is cited as the source on every response.
+The Bank for International Settlements in Basel, owned by about 60 central banks, compiles the exchange rates its members report into one dataset: daily rates against the U.S. dollar for about 70 currencies and monthly averages for about 180, many with history going back decades. It updates the daily series about once a week, a few days behind the central banks themselves. The API serves the daily rates under base USD and, for currencies with no daily series, the newest monthly average, dated the month's last day. The latest table is on every plan and history on paid plans, as for every source; the BIS is cited as the source on every response.
 
 > **Source: Bank for International Settlements (BIS), bilateral exchange rates (WS_XRU), https://data.bis.org/topics/XRU. Served free of charge under the BIS terms of use; not an official BIS product.**
 >
@@ -292,7 +223,7 @@ curl "https://allratestoday.com/api/v1/central-bank/bis/latest?format=xml&api_ke
 - MCP server: `npx -y @allratestoday/central-bank-mcp` (stdio) or the hosted endpoint `https://allratestoday.com/api/mcp` — tools for official rates, history, cross-bank comparison and publication calendars
 - Already using the general SDK or MCP server? Since 2026-10-01 [`@allratestoday/sdk`](https://www.npmjs.com/package/@allratestoday/sdk) 1.4+ has `officialRates('bis')` and [`@allratestoday/mcp-server`](https://www.npmjs.com/package/@allratestoday/mcp-server) 0.6+ has a `get_official_rates` tool — both return this source's latest table with no key, so you can add it without a second dependency
 - Claude Code plugin (no key): `/plugin marketplace add AllRates-Today/claude-code-plugin` then `/plugin install allratestoday@allratestoday` — bundles both MCP servers plus an `/official-rate bis ...` command
-- Evaluating? Agents can self-issue a trial key with no signup: `POST https://allratestoday.com/api/agent/keys` (send `Content-Type: application/json`) returns a 100-call key valid 7 days that covers the free-plan methods (latest table, pairs); BIS dated tables and history are free on every plan as well. The MCP servers expose it as `request_trial_key`
+- Evaluating? Agents can self-issue a trial key with no signup: `POST https://allratestoday.com/api/agent/keys` (send `Content-Type: application/json`) returns a 100-call key valid 7 days that covers the free-plan methods (latest table, pairs); dated tables and history need a [paid plan](https://allratestoday.com/pricing/). The MCP servers expose it as `request_trial_key`
 - Machine-readable site guide: [llms.txt](https://allratestoday.com/llms.txt) · [for-ai-agents](https://allratestoday.com/for-ai-agents/)
 
 ## ⚖️ Official vs derived rates
@@ -323,6 +254,7 @@ try {
 | — | Missing `apiKey` (thrown before any request) |
 | `400` | Malformed date or parameters |
 | `401` | Invalid API key |
+| `403` | Endpoint needs a [paid plan](https://allratestoday.com/pricing/) (historical dates & series) |
 | `404` | Pair or date range not covered by Bank for International Settlements |
 | `429` | Monthly quota exceeded |
 
@@ -345,7 +277,7 @@ getRate('USD', 'JPY', { apiKey: 'art_live_...' }).then((pair) => console.log(pai
 ## 💡 Quota tips
 
 - Rates change once a week — cache the official table locally and a small monthly quota goes a long way.
-- BIS requests cost no quota: they are not counted against your key's monthly allowance.
+- Every request counts toward your AllRatesToday quota, shared across all AllRatesToday endpoints on your key.
 
 ## 📖 Methods reference
 
@@ -353,8 +285,8 @@ getRate('USD', 'JPY', { apiKey: 'art_live_...' }).then((pair) => console.log(pai
 | ------ | ---- | ----------- |
 | `getRate(source, target, { apiKey })` | Free | Latest rate for one pair, resolved from the official table |
 | `getLatestRates({ apiKey })` | Free | The international organisation's full latest official table |
-| `getRatesForDate(date, { apiKey, source?, target? })` | Free | The official table (or one pair) for a YYYY-MM-DD date |
-| `getHistory({ symbol \| source+target, from?, to? }, { apiKey })` | Free | Daily series since 2000 |
+| `getRatesForDate(date, { apiKey, source?, target? })` | Paid | The official table (or one pair) for a YYYY-MM-DD date |
+| `getHistory({ symbol \| source+target, from?, to? }, { apiKey })` | Paid | Daily series since 2000 |
 
 ## 📥 Bulk data (no key)
 
