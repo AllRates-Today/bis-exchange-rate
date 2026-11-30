@@ -31,7 +31,75 @@ Get a free API key at [allratestoday.com/register](https://allratestoday.com/reg
 The image is rendered live from the keyless endpoint, so it follows the international organisation's publications on npm and on GitHub alike without a new release. The same table as text is folded below for search and copy-paste: on GitHub [a daily Action](.github/workflows/daily-table.yml) refreshes it whenever the international organisation publishes a new table; on npm it is as of the package's publish date.
 
 <!-- daily-table:start -->
-_The table is filled in by the daily workflow._
+<details>
+<summary>Table as text: published 2026-11-24 by Bank for International Settlements — 123 rates, first 60 shown. Updated 2026-11-30.</summary>
+
+| Base | Quote | Type | Rate |
+| --- | --- | --- | ---: |
+| USD | AED | reference | 3.6725 |
+| USD | ALL | reference | 81.89 |
+| USD | AMD | monthly_average | 363.594762 |
+| USD | ANG | monthly_average | 1.79 |
+| USD | AOA | monthly_average | 912.9234 |
+| USD | ARS | monthly_average | 1525.0191 |
+| USD | ARS | reference | 1545.3974 |
+| USD | AUD | reference | 1.505701 |
+| USD | AWG | monthly_average | 1.79 |
+| USD | AZN | monthly_average | 1.7 |
+| USD | BAM | monthly_average | 1.744576 |
+| USD | BAM | reference | 1.750653 |
+| USD | BBD | monthly_average | 2 |
+| USD | BDT | monthly_average | 122.950577 |
+| USD | BHD | monthly_average | 0.376 |
+| USD | BIF | monthly_average | 2997.98 |
+| USD | BND | reference | 1.2911 |
+| USD | BRL | reference | 5.8696525 |
+| USD | BSD | monthly_average | 1 |
+| USD | BTN | monthly_average | 95.464124 |
+| USD | BWP | monthly_average | 17.6901 |
+| USD | BYN | monthly_average | 2.9462 |
+| USD | BZD | monthly_average | 2 |
+| USD | CAD | reference | 1.432728 |
+| USD | CHF | reference | 0.837636 |
+| USD | CLP | reference | 1017.66 |
+| USD | CNY | reference | 6.664508 |
+| USD | COP | reference | 3415.1 |
+| USD | CRC | monthly_average | 449.528 |
+| USD | CVE | monthly_average | 95.158714 |
+| USD | CZK | reference | 22.282222 |
+| USD | DJF | monthly_average | 177.721 |
+| USD | DKK | reference | 6.817842 |
+| USD | DOP | monthly_average | 58.8755 |
+| USD | DZD | monthly_average | 134.503655 |
+| USD | DZD | reference | 135.9107 |
+| USD | EGP | monthly_average | 50.3017 |
+| USD | ERN | monthly_average | 15.075 |
+| USD | EUR | reference | 0.912159 |
+| USD | FJD | monthly_average | 2.232291 |
+| USD | GBP | reference | 0.763477 |
+| USD | GEL | monthly_average | 2.6114 |
+| USD | GMD | monthly_average | 72.354398 |
+| USD | GTQ | monthly_average | 7.63186 |
+| USD | HKD | reference | 7.841832 |
+| USD | HNL | monthly_average | 26.880329 |
+| USD | HTG | monthly_average | 130.5176 |
+| USD | HUF | reference | 337.225212 |
+| USD | IDR | reference | 18228.203959 |
+| USD | ILS | reference | 3.340144 |
+| USD | INR | reference | 92.918909 |
+| USD | ISK | reference | 125.15 |
+| USD | JMD | monthly_average | 158.050875 |
+| USD | JOD | monthly_average | 0.71 |
+| USD | JPY | reference | 159.071422 |
+| USD | KES | monthly_average | 129.54 |
+| USD | KGS | monthly_average | 87.44959 |
+| USD | KHR | monthly_average | 4049.725806 |
+| USD | KMF | monthly_average | 424.362726 |
+| USD | KRW | reference | 1344.513363 |
+
+</details>
+
+[Full table on the Bank for International Settlements rates page](https://allratestoday.com/central-bank-rates-api/bis/) · Source: [Bank for International Settlements (BIS), bilateral exchange rates (WS_XRU), https://data.bis.org/topics/XRU. Served free of charge under the BIS terms of use; not an official BIS product.](https://allratestoday.com/central-bank-rates-api/bis/). Rates are as printed by the international organisation; AllRatesToday is not affiliated with it.
 <!-- daily-table:end -->
 
 ## 📦 Installation
