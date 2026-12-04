@@ -32,70 +32,70 @@ The image is rendered live from the keyless endpoint, so it follows the internat
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-24 by Bank for International Settlements — 123 rates, first 60 shown. Updated 2026-11-30.</summary>
+<summary>Table as text: published 2026-12-01 by Bank for International Settlements — 124 rates, first 60 shown. Updated 2026-12-04.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
 | USD | AED | reference | 3.6725 |
 | USD | ALL | reference | 81.89 |
-| USD | AMD | monthly_average | 363.594762 |
+| USD | AMD | monthly_average | 361.553636 |
 | USD | ANG | monthly_average | 1.79 |
 | USD | AOA | monthly_average | 912.9234 |
 | USD | ARS | monthly_average | 1525.0191 |
-| USD | ARS | reference | 1545.3974 |
-| USD | AUD | reference | 1.505701 |
+| USD | ARS | reference | 1592.0227 |
+| USD | AUD | reference | 1.503897 |
 | USD | AWG | monthly_average | 1.79 |
 | USD | AZN | monthly_average | 1.7 |
 | USD | BAM | monthly_average | 1.744576 |
-| USD | BAM | reference | 1.750653 |
+| USD | BAM | reference | 1.785005 |
 | USD | BBD | monthly_average | 2 |
-| USD | BDT | monthly_average | 122.950577 |
+| USD | BDT | monthly_average | 123.443519 |
 | USD | BHD | monthly_average | 0.376 |
 | USD | BIF | monthly_average | 2997.98 |
-| USD | BND | reference | 1.2911 |
-| USD | BRL | reference | 5.8696525 |
+| USD | BND | reference | 1.2897 |
+| USD | BOB | monthly_average | 11.859 |
+| USD | BRL | reference | 5.556615 |
 | USD | BSD | monthly_average | 1 |
-| USD | BTN | monthly_average | 95.464124 |
+| USD | BTN | monthly_average | 95.494927 |
 | USD | BWP | monthly_average | 17.6901 |
 | USD | BYN | monthly_average | 2.9462 |
 | USD | BZD | monthly_average | 2 |
-| USD | CAD | reference | 1.432728 |
-| USD | CHF | reference | 0.837636 |
-| USD | CLP | reference | 1017.66 |
-| USD | CNY | reference | 6.664508 |
+| USD | CAD | reference | 1.42569 |
+| USD | CHF | reference | 0.842853 |
+| USD | CLP | reference | 1034.97 |
+| USD | CNY | reference | 6.664619 |
 | USD | COP | reference | 3415.1 |
-| USD | CRC | monthly_average | 449.528 |
+| USD | CRC | monthly_average | 453.909355 |
 | USD | CVE | monthly_average | 95.158714 |
-| USD | CZK | reference | 22.282222 |
+| USD | CZK | reference | 22.33153 |
 | USD | DJF | monthly_average | 177.721 |
-| USD | DKK | reference | 6.817842 |
+| USD | DKK | reference | 6.852205 |
 | USD | DOP | monthly_average | 58.8755 |
 | USD | DZD | monthly_average | 134.503655 |
 | USD | DZD | reference | 135.9107 |
 | USD | EGP | monthly_average | 50.3017 |
 | USD | ERN | monthly_average | 15.075 |
-| USD | EUR | reference | 0.912159 |
+| USD | EUR | reference | 0.916842 |
 | USD | FJD | monthly_average | 2.232291 |
-| USD | GBP | reference | 0.763477 |
+| USD | GBP | reference | 0.765958 |
 | USD | GEL | monthly_average | 2.6114 |
 | USD | GMD | monthly_average | 72.354398 |
-| USD | GTQ | monthly_average | 7.63186 |
-| USD | HKD | reference | 7.841832 |
-| USD | HNL | monthly_average | 26.880329 |
+| USD | GTQ | monthly_average | 7.64203 |
+| USD | HKD | reference | 7.837719 |
+| USD | HNL | monthly_average | 26.895505 |
 | USD | HTG | monthly_average | 130.5176 |
-| USD | HUF | reference | 337.225212 |
-| USD | IDR | reference | 18228.203959 |
-| USD | ILS | reference | 3.340144 |
-| USD | INR | reference | 92.918909 |
-| USD | ISK | reference | 125.15 |
-| USD | JMD | monthly_average | 158.050875 |
+| USD | HUF | reference | 337.902265 |
+| USD | IDR | reference | 18360.749977 |
+| USD | ILS | reference | 3.243513 |
+| USD | INR | reference | 92.503255 |
+| USD | ISK | reference | 125.94 |
+| USD | JMD | monthly_average | 158.775781 |
 | USD | JOD | monthly_average | 0.71 |
-| USD | JPY | reference | 159.071422 |
-| USD | KES | monthly_average | 129.54 |
+| USD | JPY | reference | 159.869808 |
+| USD | KES | monthly_average | 129.86 |
 | USD | KGS | monthly_average | 87.44959 |
-| USD | KHR | monthly_average | 4049.725806 |
-| USD | KMF | monthly_average | 424.362726 |
-| USD | KRW | reference | 1344.513363 |
+| USD | KHR | monthly_average | 4072.951613 |
+| USD | KMF | monthly_average | 439.19457 |
 
 </details>
 
