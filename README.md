@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the internat
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-01 by Bank for International Settlements — 124 rates, first 60 shown. Updated 2026-12-04.</summary>
+<summary>Table as text: published 2026-12-08 by Bank for International Settlements — 119 rates, first 60 shown. Updated 2026-12-10.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
@@ -42,8 +42,8 @@ The image is rendered live from the keyless endpoint, so it follows the internat
 | USD | ANG | monthly_average | 1.79 |
 | USD | AOA | monthly_average | 912.9234 |
 | USD | ARS | monthly_average | 1525.0191 |
-| USD | ARS | reference | 1592.0227 |
-| USD | AUD | reference | 1.503897 |
+| USD | ARS | reference | 1619.0835 |
+| USD | AUD | reference | 1.520192 |
 | USD | AWG | monthly_average | 1.79 |
 | USD | AZN | monthly_average | 1.7 |
 | USD | BAM | monthly_average | 1.744576 |
@@ -51,51 +51,51 @@ The image is rendered live from the keyless endpoint, so it follows the internat
 | USD | BBD | monthly_average | 2 |
 | USD | BDT | monthly_average | 123.443519 |
 | USD | BHD | monthly_average | 0.376 |
-| USD | BIF | monthly_average | 2997.98 |
-| USD | BND | reference | 1.2897 |
+| USD | BND | reference | 1.2938 |
 | USD | BOB | monthly_average | 11.859 |
-| USD | BRL | reference | 5.556615 |
+| USD | BRL | reference | 5.7636917 |
 | USD | BSD | monthly_average | 1 |
 | USD | BTN | monthly_average | 95.494927 |
 | USD | BWP | monthly_average | 17.6901 |
-| USD | BYN | monthly_average | 2.9462 |
+| USD | BYN | monthly_average | 3.0065 |
 | USD | BZD | monthly_average | 2 |
-| USD | CAD | reference | 1.42569 |
-| USD | CHF | reference | 0.842853 |
-| USD | CLP | reference | 1034.97 |
-| USD | CNY | reference | 6.664619 |
-| USD | COP | reference | 3415.1 |
+| USD | CAD | reference | 1.42624 |
+| USD | CHF | reference | 0.855431 |
+| USD | CLP | reference | 1035.9 |
+| USD | CNY | reference | 6.67352 |
+| USD | COP | reference | 3490.6 |
 | USD | CRC | monthly_average | 453.909355 |
 | USD | CVE | monthly_average | 95.158714 |
-| USD | CZK | reference | 22.33153 |
+| USD | CZK | reference | 22.575143 |
 | USD | DJF | monthly_average | 177.721 |
-| USD | DKK | reference | 6.852205 |
-| USD | DOP | monthly_average | 58.8755 |
+| USD | DKK | reference | 6.890928 |
 | USD | DZD | monthly_average | 134.503655 |
-| USD | DZD | reference | 135.9107 |
+| USD | DZD | reference | 137.5966 |
 | USD | EGP | monthly_average | 50.3017 |
 | USD | ERN | monthly_average | 15.075 |
-| USD | EUR | reference | 0.916842 |
+| USD | EUR | reference | 0.921999 |
 | USD | FJD | monthly_average | 2.232291 |
-| USD | GBP | reference | 0.765958 |
+| USD | GBP | reference | 0.769777 |
 | USD | GEL | monthly_average | 2.6114 |
-| USD | GMD | monthly_average | 72.354398 |
 | USD | GTQ | monthly_average | 7.64203 |
-| USD | HKD | reference | 7.837719 |
+| USD | HKD | reference | 7.831366 |
 | USD | HNL | monthly_average | 26.895505 |
-| USD | HTG | monthly_average | 130.5176 |
-| USD | HUF | reference | 337.902265 |
-| USD | IDR | reference | 18360.749977 |
-| USD | ILS | reference | 3.243513 |
-| USD | INR | reference | 92.503255 |
-| USD | ISK | reference | 125.94 |
+| USD | HUF | reference | 340.033192 |
+| USD | IDR | reference | 18398.497142 |
+| USD | ILS | reference | 3.269131 |
+| USD | INR | reference | 92.540107 |
+| USD | ISK | reference | 126.09 |
 | USD | JMD | monthly_average | 158.775781 |
 | USD | JOD | monthly_average | 0.71 |
-| USD | JPY | reference | 159.869808 |
+| USD | JPY | reference | 160.658307 |
 | USD | KES | monthly_average | 129.86 |
-| USD | KGS | monthly_average | 87.44959 |
 | USD | KHR | monthly_average | 4072.951613 |
 | USD | KMF | monthly_average | 439.19457 |
+| USD | KRW | reference | 1318.956297 |
+| USD | KWD | reference | 0.3094 |
+| USD | KYD | monthly_average | 0.833333 |
+| USD | KZT | monthly_average | 450.62 |
+| USD | LBP | monthly_average | 89500 |
 
 </details>
 
