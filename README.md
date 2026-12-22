@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the internat
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-15 by Bank for International Settlements — 119 rates, first 60 shown. Updated 2026-12-17.</summary>
+<summary>Table as text: published 2026-12-15 by Bank for International Settlements — 119 rates, first 60 shown. Updated 2026-12-22.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
@@ -46,7 +46,7 @@ The image is rendered live from the keyless endpoint, so it follows the internat
 | USD | AUD | reference | 1.552315 |
 | USD | AWG | monthly_average | 1.79 |
 | USD | AZN | monthly_average | 1.7 |
-| USD | BAM | monthly_average | 1.744576 |
+| USD | BAM | monthly_average | 1.766875 |
 | USD | BAM | reference | 1.785005 |
 | USD | BBD | monthly_average | 2 |
 | USD | BDT | monthly_average | 123.443519 |
