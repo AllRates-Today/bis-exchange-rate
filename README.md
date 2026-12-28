@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the internat
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-15 by Bank for International Settlements — 119 rates, first 60 shown. Updated 2026-12-22.</summary>
+<summary>Table as text: published 2026-12-15 by Bank for International Settlements (the API currently flags this table as stale) — 119 rates, first 60 shown. Updated 2026-12-28.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
